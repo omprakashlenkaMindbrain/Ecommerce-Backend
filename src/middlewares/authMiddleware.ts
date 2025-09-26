@@ -1,7 +1,7 @@
 import { NextFunction, Request, Response } from "express";
 import jwt from "jsonwebtoken";
 
-const SEC_KEY = process.env.JWT_SECRET || "default accoding to u";
+const SEC_KEY:any = process.env.JWT_SECRET;
 
 export const verifyToken = (req: Request, res: Response, next: NextFunction) => {
     try {
